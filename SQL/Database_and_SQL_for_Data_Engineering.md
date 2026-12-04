@@ -1,9 +1,7 @@
 # Data Engineering & Big Data
-## DE 01 — Database Fundamentals & SQL for Data Engineering
+## Database & SQL for Data Engineering
 
 [![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1oLTgER5AZEJPiACyaHdX36x0xQH6teJn?usp=sharing)
-
-**Stage 3: Data Engineering & Big Data | Data Science & AI Program**
 
 ---
 
