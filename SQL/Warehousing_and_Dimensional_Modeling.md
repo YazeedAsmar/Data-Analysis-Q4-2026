@@ -2,11 +2,6 @@
 
 [![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/13QyPjnYXIkHHYXwsNqUGiZuxZnvI1tVc?usp=sharing)
 
-**Program:** Data Science & AI  
-**Stage:** Stage 3 — Data Engineering & Big Data  
-**Unit:** DE 02  
-**Environment:** Microsoft SQL Server 2025 · AdventureWorksDW2022 · VS Code MSSQL Extension  
-
 ---
 
 ## Overview
