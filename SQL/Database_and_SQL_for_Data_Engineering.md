@@ -1,5 +1,4 @@
-# Data Engineering & Big Data
-## Database & SQL for Data Engineering
+## Database & SQL 
 
 [![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1oLTgER5AZEJPiACyaHdX36x0xQH6teJn?usp=sharing)
 
