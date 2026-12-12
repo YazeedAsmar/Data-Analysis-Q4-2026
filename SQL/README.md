@@ -1,4 +1,4 @@
-# SQL & Data Engineering
+# SQL & Database 
 
 A practical SQL learning track built around the **AdventureWorks Cycles** business scenario and the **AdventureWorksDW2022** sample database.
 
